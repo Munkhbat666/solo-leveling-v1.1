@@ -1,0 +1,354 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+
+    margin:0;
+
+    min-height:100vh;
+
+    background:
+
+    radial-gradient(
+    circle at top,
+    #5b008f,
+    #050505 70%
+    );
+
+    color:white;
+
+    font-family:
+
+    Arial, Helvetica, sans-serif;
+
+}
+
+
+
+.app {
+
+    width:95%;
+
+    max-width:500px;
+
+    margin:auto;
+
+    padding:20px;
+
+}
+
+
+
+h1 {
+
+    text-align:center;
+
+    color:#e5b3ff;
+
+    font-size:32px;
+
+    text-shadow:
+
+    0 0 10px #9d00ff,
+
+    0 0 30px #9d00ff;
+
+}
+
+
+
+
+
+.card {
+
+    background:
+
+    rgba(10,10,15,0.92);
+
+    border:2px solid #8a2be2;
+
+    border-radius:22px;
+
+    padding:20px;
+
+    margin-bottom:20px;
+
+
+    box-shadow:
+
+    0 0 20px
+
+    rgba(138,43,226,0.7);
+
+
+}
+
+
+
+
+
+h2 {
+
+    color:#e8c7ff;
+
+}
+
+
+
+
+
+p {
+
+    font-size:18px;
+
+}
+
+
+
+
+
+label {
+
+    display:block;
+
+    margin:15px 0;
+
+    font-size:17px;
+
+}
+
+
+
+
+
+input[type="checkbox"] {
+
+    width:20px;
+
+    height:20px;
+
+    accent-color:#9d00ff;
+
+    margin-right:10px;
+
+}
+
+
+
+
+
+button {
+
+    width:100%;
+
+    padding:14px;
+
+
+    border:none;
+
+    border-radius:18px;
+
+
+    margin-top:15px;
+
+
+    background:
+
+    linear-gradient(
+
+    90deg,
+
+    #7200ff,
+
+    #d580ff
+
+    );
+
+
+    color:white;
+
+
+    font-size:16px;
+
+    font-weight:bold;
+
+
+    box-shadow:
+
+    0 0 15px #8a2be2;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+button:active {
+
+
+    transform:scale(0.95);
+
+
+}
+
+
+
+
+
+
+/* EVOLUTION CIRCLE */
+
+
+.circle {
+
+
+    width:180px;
+
+    height:180px;
+
+
+    margin:20px auto;
+
+
+    border-radius:50%;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    justify-content:center;
+
+
+    background:
+
+
+    conic-gradient(
+
+    #9d00ff 0deg,
+
+    #9d00ff 0deg,
+
+    #222 0deg
+
+    );
+
+
+    border:8px solid #8a2be2;
+
+
+    box-shadow:
+
+    0 0 30px purple;
+
+
+}
+
+
+
+
+.circle span {
+
+
+    width:130px;
+
+    height:130px;
+
+
+    background:#080808;
+
+
+    border-radius:50%;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    justify-content:center;
+
+
+    font-size:28px;
+
+
+    color:#e5b3ff;
+
+
+}
+
+
+
+
+
+#report {
+
+
+    color:#d580ff;
+
+    line-height:1.8;
+
+
+}
+
+
+
+
+
+
+
+/* RESET BUTTON */
+
+
+button:last-child {
+
+
+    background:
+
+    linear-gradient(
+
+    90deg,
+
+    #800000,
+
+    red
+
+    );
+
+
+}
+
+
+
+
+
+
+
+/* MOBILE FEEL */
+
+
+@media(max-width:400px){
+
+
+    h1{
+
+        font-size:26px;
+
+    }
+
+
+    .card{
+
+        padding:15px;
+
+    }
+
+
+}

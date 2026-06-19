@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Shadow System</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="app">
+
+
+<h1>⚔️ SHADOW SYSTEM ⚔️</h1>
+
+
+<div class="card">
+
+<h2>👤 PLAYER STATUS</h2>
+
+<p>LEVEL:
+<span id="level">1</span>
+</p>
+
+<p>RANK:
+<span id="rank">E</span>
+</p>
+
+<p>🔥 STREAK:
+<span id="streak">0</span> Days
+</p>
+
+<p>
+TOTAL EXP:
+<span id="totalExp">0</span>
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>🧠 INTELLIGENCE</h2>
+
+<p>
+EXP:
+<span id="intExp">0</span>
+</p>
+
+
+<label>
+<input type="checkbox" id="chess">
+30 min Chess
+</label>
+
+
+<label>
+<input type="checkbox" id="book">
+1 Hour Reading
+</label>
+
+
+<label>
+<input type="checkbox" id="coding">
+1 Hour Coding
+</label>
+
+
+
+<button onclick="claimInt()">
+CLAIM INT EXP
+</button>
+
+
+</div>
+
+
+
+
+
+
+<div class="card">
+
+
+<h2>💪 PHYSICAL</h2>
+
+
+<p>
+EXP:
+<span id="phyExp">0</span>
+</p>
+
+
+<p id="physicalQuest">
+Current Quest: 10 Squats
+</p>
+
+
+<label>
+<input type="checkbox" id="exercise">
+Complete Challenge
+</label>
+
+
+<button onclick="claimPhysical()">
+CLAIM PHYSICAL EXP
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="card">
+
+
+<h2>🌙 DAILY QUEST</h2>
+
+
+<label>
+<input type="checkbox" id="run">
+10KM Run
+</label>
+
+
+<label>
+<input type="checkbox" id="push">
+100 Push Up
+</label>
+
+
+<label>
+<input type="checkbox" id="pull">
+100 Pull Up
+</label>
+
+
+<label>
+<input type="checkbox" id="water">
+3L Water
+</label>
+
+
+
+<button onclick="claimDaily()">
+COMPLETE DAILY
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="card">
+
+
+<h2>👑 EVOLUTION</h2>
+
+
+<p>
+
+SUNG JIN WOO PROGRESS
+
+</p>
+
+
+<div class="circle">
+
+<span id="evolution">
+0%
+</span>
+
+
+</div>
+
+
+<p>
+
+Requirement:
+
+100 Day Streak + Level 100
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="card">
+
+
+<h2>📜 TODAY REPORT</h2>
+
+
+<p id="report">
+
+System Ready...
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<button onclick="resetSystem()">
+
+⚠️ RESET SYSTEM
+
+</button>
+
+
+
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
